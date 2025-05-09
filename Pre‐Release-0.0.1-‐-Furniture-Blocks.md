@@ -33,6 +33,7 @@ The following are the features and crafting recipes of the currently implemented
 ![fragile door](https://github.com/user-attachments/assets/9714face-f7cc-4819-a8c4-7c74a87fbbf7)
 
 - Radish Seedlings:
+
 (Use 2 beetroot seeds and wait until fully grown to harvest beetroots. Hint: look for white! This will be replaced by radishes, of course!)
 
 ![radish seedlings](https://github.com/user-attachments/assets/bebbaadd-8286-4841-8586-f277022f93ff)
