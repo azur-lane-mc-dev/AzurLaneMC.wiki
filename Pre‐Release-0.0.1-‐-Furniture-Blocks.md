@@ -49,6 +49,8 @@ The following are the features and crafting recipes of the currently implemented
 ![mouse](https://github.com/user-attachments/assets/3d358689-a36a-4e45-86d0-542e0d6530d9)
 
 - Chalkboard:
+
+
 (pulls up a generic interface, will eventually be used for chalk drawing!)
 
 ![chalkboard](https://github.com/user-attachments/assets/a160a09e-cf44-4144-8317-50dcb5177b96)
