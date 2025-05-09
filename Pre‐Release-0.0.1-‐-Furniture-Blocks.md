@@ -1,32 +1,39 @@
-The following are the crafting recipes for the currently implemented furniture items. I strongly recommend using a utility mod like JEI to have up-to-date crafting references.
+The following are the features and crafting recipes of the currently implemented furniture items. I strongly recommend using a utility mod like JEI to have up-to-date crafting references.
 
 ***
 
 # _Interactable Blocks_
 ## Lighting
 - Anglerfish Lamp:
+(dim light source, toggled)
 
 ![anglerfish lamp](https://github.com/user-attachments/assets/16d94143-ab4d-475b-869e-2fde58204538)
 
 - Candlestick:
+(moderate light source, toggled)
+
 (Combine redstone torch with a Broken Washbasin, represented by the star shape. Scroll for the washbasin recipe below.)
 
 ![candlestick](https://github.com/user-attachments/assets/fc3aabb9-99fc-4c0d-ad0a-79eeaa96f197)
 
 - Kerosene Lamp:
+(bright light source, toggled)
 
 ![kerosene lamp](https://github.com/user-attachments/assets/5c71a405-6bff-4b0f-85d8-52486dc0bff7)
 
 ## Utility
 - Cardboard Box:
+(9-slot storage)
 
 ![cardboard box](https://github.com/user-attachments/assets/bf475e77-3c61-4318-ab28-1ecb363cecd6)
 
 - Fragile Door:
+(sliding door, toggled)
 
 ![fragile door](https://github.com/user-attachments/assets/9714face-f7cc-4819-a8c4-7c74a87fbbf7)
 
 - Radish Seedlings:
+(Use 2 beetroot seeds and wait until fully grown to harvest beetroots. Hint: look for white! This will be replaced by radishes, of course!)
 
 ![radish seedlings](https://github.com/user-attachments/assets/bebbaadd-8286-4841-8586-f277022f93ff)
 
@@ -40,6 +47,7 @@ The following are the crafting recipes for the currently implemented furniture i
 ![mouse](https://github.com/user-attachments/assets/3d358689-a36a-4e45-86d0-542e0d6530d9)
 
 - Chalkboard:
+(pulls up a generic interface, will eventually be used for chalk drawing!)
 
 ![chalkboard](https://github.com/user-attachments/assets/a160a09e-cf44-4144-8317-50dcb5177b96)
 
