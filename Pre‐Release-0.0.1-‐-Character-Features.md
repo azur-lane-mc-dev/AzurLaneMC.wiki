@@ -11,3 +11,7 @@
 ***
 
 You can also use "/summon" + any of the entity ids to spawn in a character, but you won't have the ability to make them follow you or explore any other player-dependent interactions.
+
+***
+
+Attaching a leash will play that character's rigging animation. Currently, only Ayanami and Enterprise have had this animation implemented.
