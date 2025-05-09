@@ -102,3 +102,9 @@ The following are the features and crafting recipes of the currently implemented
 - Tattered Mat:
 
 ![tattered mat](https://github.com/user-attachments/assets/2d0c8782-cbf8-4f01-8957-c7613c8dfc57)
+
+
+***
+
+![2025-05-09_16 55 18](https://github.com/user-attachments/assets/288fd92a-0ab0-485f-92f9-df12dc2bfcc0)
+![2025-05-09_16 55 36](https://github.com/user-attachments/assets/fca3fb5c-0b22-4401-9125-4719ab3ab55d)
