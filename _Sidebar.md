@@ -1,3 +1,3 @@
-**Latest version:**
+_**Latest version:**_
 
-_**0.0.3-Snapshot (alpha/pre-release)**_
+**0.0.3-Snapshot (alpha/pre-release)**
