@@ -1,4 +1,4 @@
-The following are the features and crafting recipes of the currently implemented furniture items. I strongly recommend using a utility mod like JEI to have up-to-date crafting references.
+The following are the features and crafting recipes of the currently implemented furniture items. Use a utility mod like JEI to have up-to-date crafting references.
 
 ***
 
