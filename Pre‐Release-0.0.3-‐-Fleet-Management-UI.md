@@ -37,3 +37,26 @@ Similar to the previous group, the ambush group also intercepts forces, but with
 ### Reserve Group (set using Diamond Block) ![position_reserve](https://github.com/user-attachments/assets/46160a28-5185-47d0-b006-faa7a92f039d)
 
 Our final option for assignment is the reserve group. Repair ships, munition ships, and light carriers are all excellent candidates, however any type of ship can be assigned. This group fills all of the support needs of the fleet and can be positioned to serve that end. Such tasks range from ad hoc repairs to minelaying, oil tending to ammunition restocking, and everything in-between and beyond. For forays to gather resources, assignees can even be given the task of carrying precious bulks of cargo!
+
+
+# Statuses
+
+Over the course of any operation, a ship can run into some tricky issues. Poor navigation and weather can lead to hull damage from running into land. Enemy torpedoes cause ruptures to the integrity of a ship's hull, leading to flooding. Ammunition stock on-ship can be set ablaze from misfortunate broadsides. Elite foes can implement communications jamming, preventing new orders from being given in a timely manner.
+
+Some of these can be resolved with a repair ship, and some resolve themselves from a character's innate repairing abilities. Keep an eye out for equipment that can mitigate these hindrances or even boost resistance to them!
+
+
+# Fuel Storage & Ammunition
+
+In order for a character's naval rigging to work, they'll need it powered by a fuel source. Typically, this is some variety of oil or coal. Keep a good stock of it both at your base and with your fleet while they're deployed. Smaller vessels store less but also consume less, while the opposite is true for larger vessels. You can assign a member of your reserve group to carry fuel cargo to amplify your fleet's operative range.
+
+Similarly, you'll need to keep a good stock of munitions, especially in drawn-out engagements. By the time you deploy your fleet, you'll have given each character an assortment of equipment. Aircraft will need bombs and bullets, naval-caliber turrets will need shells, and torpedoes will need to be kept on standby for launch. If equipment doesn't have ammo, it simply can't be used. Like above, you can assign a reserve group member to carry munitions.
+
+
+# Health & Morale
+
+The final element of the fleet UI, these bars display the character's current health and morale as a percentage of a total.
+
+Health is an indicator of hull integrity and a ship's ability to function. If this hits 0, the ship's rigging will fail, sinking them into the murky depths of the ocean. Should a member of your fleet approach their limits, consider a graceful (and tactical) retreat.
+
+Morale is the willpower of your ship to operate smoothly. Keep morale high by limiting risky maneuvers and overly frequent deployment. While morale will naturally regenerate outside of combat with time, you can accelerate this process by building and fine-tuning dormitory rooms for each character while they're off-duty. A character with low morale is at risk of mutiny or disregarding orders. A morale of 0 will instigate a mental break where you can lose control of that party member very chaotically.
