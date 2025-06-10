@@ -38,6 +38,6 @@ Sailing-era style cannons are also crafted using this machine, but accept a diff
 
 # Making Munitions
 
-## Different Solutions for the Same Problem
-
 ## Ammunition Smithy
+
+## Different Solutions for the Same Problem
