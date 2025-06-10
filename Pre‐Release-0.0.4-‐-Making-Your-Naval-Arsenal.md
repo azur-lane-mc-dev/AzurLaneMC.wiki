@@ -14,6 +14,5 @@ This machine has a single input and many outputs. To use it, start by providing 
 
 ![rifling ui example](https://github.com/user-attachments/assets/fbc36177-cd4d-4d02-9fdc-fe5db4948c87)
 
-
 There are several generalized calibers of gun barrel to be aware of. The diameters listed with each of these types are not set in stone. For example, the 30mm can be used for both aviation (plane) guns and anti-air guns, even though you make it from specifically an Aviation-Caliber Barrel.
 
