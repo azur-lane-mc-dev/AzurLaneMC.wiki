@@ -25,3 +25,19 @@ There are several generalized calibers of gun barrel to be aware of. The diamete
 * Battleship (340 ~ 460mm)
 
 Sailing-era style cannons are also crafted using this machine, but accept a different ammunition type: cannonballs, instead of shells. They come in 12-, 24-, and 36-pound flavors.
+
+## Turret Constructor
+
+## Naval Assembly
+
+# Soaring the Skies
+
+## Fuselage Station
+
+## Aviation Joiner
+
+# Making Munitions
+
+## Different Solutions for the Same Problem
+
+## Ammunition Smithy
